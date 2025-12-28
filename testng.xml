@@ -1,0 +1,10 @@
+<?xml-model href="testng.xsd"?>
+<suite name="PizzaHut Suite">
+    <test name="pizzahut001">
+        <parameter name="url" value="https://www.pizzahut.co.in/"/>
+        <parameter name="location" value="Lulu Mall, Bangalore"/>
+        <classes>
+            <class name="testngtests.PizzaHutTestNGTest"/>
+        </classes>
+    </test>
+</suite>
